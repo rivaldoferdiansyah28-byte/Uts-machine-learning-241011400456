@@ -1,8 +1,6 @@
 # 📊 UTS Machine Learning: Linear & Logistic Regression from Scratch
 
-Repositori ini berisi pengerjaan Ujian Tengah Semester (UTS) mata kuliah **Machine Learning**. Seluruh model, fungsi loss, metrik evaluasi, dan proses *train-test split* diimplementasikan secara mandiri menggunakan **NumPy** (*from scratch*) tanpa bergantung pada `scikit-learn` (kecuali untuk soal bonus perbandingan).
 
----
 
 ## 👨‍💻 Identitas Mahasiswa
 
